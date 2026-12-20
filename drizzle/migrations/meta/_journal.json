@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797426833111,
+      "tag": "0000_create_purchase_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797427087624,
+      "tag": "0001_purchase_requests_card_orders",
+      "breakpoints": true
+    }
+  ]
+}
